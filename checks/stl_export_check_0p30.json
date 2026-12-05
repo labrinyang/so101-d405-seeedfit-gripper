@@ -1,0 +1,40 @@
+{
+ "SO101_Gripper_D405_SeeedFit_0p30.stl": {
+  "tol": 0.01,
+  "ang": 0.1,
+  "r": 0.002,
+  "filled_loops": 0,
+  "dv_pct": 0.0065,
+  "dev_mesh_to_brep": 0.0112,
+  "dev_brep_to_mesh": 0.0127,
+  "faces": 92154,
+  "brep_vol": 63859.72,
+  "mesh_vol": 63863.89,
+  "print_stl": "SO101_Gripper_D405_SeeedFit_0p30_print_orientation.stl"
+ },
+ "SO101_Wrist_Roll_Follower_SeeedFit_0p30.stl": {
+  "tol": 0.01,
+  "ang": 0.1,
+  "r": 0.002,
+  "filled_loops": 0,
+  "dv_pct": 0.0072,
+  "dev_mesh_to_brep": 0.0104,
+  "dev_brep_to_mesh": 0.0113,
+  "faces": 81620,
+  "brep_vol": 56069.3,
+  "mesh_vol": 56073.33
+ },
+ "FitTest_Ring_OptB_0p30.stl": {
+  "tol": 0.01,
+  "ang": 0.1,
+  "r": 0.002,
+  "filled_loops": 0,
+  "dv_pct": 0.0027,
+  "dev_mesh_to_brep": 0.0071,
+  "dev_brep_to_mesh": 0.0065,
+  "faces": 5290,
+  "brep_vol": 4367.15,
+  "mesh_vol": 4367.27,
+  "print_stl": "FitTest_Ring_OptB_0p30_print_orientation.stl"
+ }
+}

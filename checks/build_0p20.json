@@ -1,0 +1,132 @@
+{
+ "offset": 0.2,
+ "faces": [
+  {
+   "face": "-Y@-12.4",
+   "plane": -12.399,
+   "gap_before": -0.001,
+   "gap_after": 0.199,
+   "area": 1005.1
+  },
+  {
+   "face": "-Z@-15.9",
+   "plane": -16.099,
+   "gap_before": 0.199,
+   "gap_after": 0.399,
+   "area": 178.1
+  },
+  {
+   "face": "-Z@-17.7",
+   "plane": -17.999,
+   "gap_before": 0.299,
+   "gap_after": 0.499,
+   "area": 176.4
+  },
+  {
+   "face": "+Y@+12.4",
+   "plane": 12.351,
+   "gap_before": -0.049,
+   "gap_after": 0.151,
+   "area": 279.9
+  },
+  {
+   "face": "+Z@+17.0",
+   "plane": 17.101,
+   "gap_before": 0.101,
+   "gap_after": 0.301,
+   "area": 272.3
+  }
+ ],
+ "ridges": [
+  {
+   "at": [
+    -13.95,
+    12.35,
+    -0.1
+   ],
+   "length": 32.0,
+   "neighbour_angle_deg": 45.0,
+   "width": 0.2
+  }
+ ],
+ "vol_so101": 56619.549111600594,
+ "vol_body": 56252.958528403564,
+ "vol_bracket": 8143.4386148487665,
+ "vol_common": 352.6776241963036,
+ "vol_final": 64043.394743404664,
+ "Msv": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   -0.015998014968753083
+  ],
+  [
+   0.0,
+   1.0,
+   0.0,
+   -0.1886591555383674
+  ],
+  [
+   0.0,
+   0.0,
+   1.0,
+   0.950110154028085
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "checks": {
+  "clip_slot_material_body": 26.32,
+  "clip_slot_material_final": 26.32,
+  "notch_material_final": 2.209,
+  "right_of_clip_body": 198.639,
+  "right_of_clip_final": 198.639,
+  "clip_box_body": 97.992,
+  "clip_box_final": 118.155,
+  "pocket_env_body": 2595.1,
+  "pocket_env_final": 2595.1
+ },
+ "export": {
+  "ok": true,
+  "watertight": true,
+  "vol_mesh": 64046.1,
+  "vol_brep": 64043.4,
+  "mesh": {
+   "tol": 0.02,
+   "ang": 0.15,
+   "watertight": true,
+   "dv_pct": 0.004,
+   "missing": []
+  }
+ },
+ "notch": {
+  "x_min": 2.6,
+  "y_max": 35.0,
+  "r": 2.5
+ },
+ "rib": {
+  "z": [
+   9.95,
+   11.45
+  ],
+  "x": [
+   -15.02,
+   2.6
+  ],
+  "y": [
+   20.2,
+   36.5
+  ]
+ },
+ "foot": {
+  "y": [
+   20.2,
+   24.111340844461633
+  ]
+ }
+}

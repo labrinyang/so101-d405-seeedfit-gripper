@@ -1,0 +1,47 @@
+SO-101 gripper with RealSense D405 mount and Seeed-style servo pocket
+https://github.com/labrinyang/so101-d405-seeedfit-gripper
+Copyright 2026 labrinyang and contributors
+
+This project contains files derived from TheRobotStudio SO-ARM100
+(https://github.com/TheRobotStudio/SO-ARM100), licensed under the Apache
+License, Version 2.0. Upstream files used, from the main branch at commit
+141aea7bcac2744d92998e30268c413202a56f96:
+
+  STEP/SO101/Follower_Specific/Wrist_Roll_Follower_SO101.step
+      SO-101 fixed jaw. Base of every part in this repository.
+  Optional/Wrist_Cam_Mount_RealSense_D405/Wrist_Roll_D405_Holder.step
+      Source of the D405 camera bracket.
+  STEP/SO100/Follower_Specific/Wrist_Roll_08c v1.step
+      SO-100 fixed jaw. Subtracted from the D405 holder to isolate the bracket.
+  STEP/SO101/Follower_Specific/Moving_Jaw_SO101.step (and its STL)
+      Moving jaw. Shown in the previews and used for the jaw sweep.
+  Simulation/SO101/assets/sts3215_03a_v1.stl
+      STS3215 servo mesh. Shown in the previews and used for the insertion
+      check, scaled to millimetres.
+
+The STEP files listed above are byte-identical to the files at that commit.
+
+The previews (preview/*.html, preview/*.png) also show the unmodified
+Wrist_Roll_Follower_SO101 and Wrist_Roll_D405_Holder for comparison, placed
+in the SO-101 assembly frame.
+
+Changes made (Apache License 2.0, section 4(b)):
+  - Wrist_Roll_Follower_SO101: five servo-pocket faces moved outward by
+    0.20 mm (0.30 mm in the *_0p30 variant); one 45-degree chamfer edge
+    moved with them. The rest of the part is unchanged.
+  - D405 bracket: Wrist_Roll_D405_Holder with the SO-100 Wrist_Roll_08c body
+    removed, placed on Wrist_Roll_Follower_SO101 in the servo frame. The root
+    is extended 3.9 mm down, with a notch over the cable clip and a 1.5 mm
+    inner rib added.
+  - Fit-test rings cut from the modified pocket; print-oriented STL copies.
+
+The servo-pocket clearance follows Seeed Studio's tuned SO-101 part, measured
+from the STL published on the Seeed Studio wiki. No Seeed Studio files are
+included.
+
+preview/*.html embed three.js r149 (https://threejs.org),
+Copyright 2010-2023 three.js authors, MIT License. See LICENSES/three.js-MIT.txt.
+
+Intel and RealSense are trademarks of Intel Corporation. This project is not
+affiliated with or endorsed by TheRobotStudio, Seeed Studio, Hugging Face or
+Intel Corporation.

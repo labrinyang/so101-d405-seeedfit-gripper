@@ -1,0 +1,3103 @@
+{
+ "name": "optB",
+ "tool": "slice_check.py v2 (scripts/v4)",
+ "created": "2026-12-05 22:40:50",
+ "input": {
+  "stl": "SO101_Gripper_D405_SeeedFit.stl",
+  "faces": 92152,
+  "watertight": true,
+  "volume_mm3": 64047.7,
+  "area_mm2": 23147.3,
+  "bodies": 1
+ },
+ "orientation": {
+  "up_given": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "up_used": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "snapped": true,
+  "yaw_deg": 0.0,
+  "T_part_to_bed": [
+   [
+    0.0,
+    0.0,
+    -1.0,
+    177.145227
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    97.235881
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    35.200001
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "note": "bed coordinates = T @ part coordinates; z = 0 is the bed; the slicer keeps this placement"
+ },
+ "slicer": {
+  "ok": true,
+  "return_code": 0,
+  "message": "Success.",
+  "warning": null,
+  "sec": 4.0,
+  "bambu_studio": "02.09.02.62",
+  "profile_set": "R",
+  "machine": "Bambu Lab P3C 0.4 nozzle",
+  "process": "0.20mm Standard SO101-R @BBL P3C",
+  "process_base": "0.20mm Standard @BBL P3C",
+  "filaments": [
+   "Bambu PETG-CF @BBL P3C",
+   "Bambu Support For PLA/PETG @BBL P3C"
+  ],
+  "process_overrides": {
+   "layer_height": "0.2",
+   "wall_loops": "2",
+   "top_shell_layers": "8",
+   "bottom_shell_layers": "8",
+   "sparse_infill_density": "10%",
+   "sparse_infill_pattern": "gyroid",
+   "enable_support": "1",
+   "support_type": "tree(auto)",
+   "support_filament": "0",
+   "support_interface_filament": "2",
+   "curr_bed_type": "Textured PEI Plate",
+   "support_top_z_distance": "0",
+   "support_interface_spacing": "0",
+   "support_interface_pattern": "rectilinear_interlaced",
+   "independent_support_layer_height": "0"
+  },
+  "settings": {
+   "layer_height": "0.2",
+   "initial_layer_print_height": "0.2",
+   "wall_loops": "2",
+   "top_shell_layers": "8",
+   "bottom_shell_layers": "8",
+   "top_shell_thickness": "1",
+   "sparse_infill_density": "10%",
+   "sparse_infill_pattern": "gyroid",
+   "wall_generator": "classic",
+   "outer_wall_line_width": "0.42",
+   "inner_wall_line_width": "0.45",
+   "sparse_infill_line_width": "0.45",
+   "internal_solid_infill_line_width": "0.42",
+   "top_surface_line_width": "0.42",
+   "initial_layer_line_width": "0.5",
+   "enable_support": "1",
+   "support_type": "tree(auto)",
+   "support_style": "default",
+   "support_threshold_angle": "30",
+   "support_on_build_plate_only": "0",
+   "support_filament": "0",
+   "support_interface_filament": "2",
+   "support_top_z_distance": "0",
+   "support_bottom_z_distance": "0.2",
+   "support_interface_spacing": "0",
+   "support_interface_top_layers": "2",
+   "support_object_xy_distance": "0.35",
+   "enable_prime_tower": "1",
+   "curr_bed_type": "Textured PEI Plate",
+   "elefant_foot_compensation": "0.18",
+   "filament_type": "PETG-CF;PLA",
+   "filament_density": "1.25,1.19",
+   "filament_flow_ratio": "0.95,1",
+   "filament_max_volumetric_speed": "6,6",
+   "nozzle_diameter": "0.4",
+   "nozzle_temperature": "255,220",
+   "printer_settings_id": "Bambu Lab P3C 0.4 nozzle",
+   "print_settings_id": "0.20mm Standard SO101-R @BBL P3C",
+   "filament_settings_id": "\"Bambu PETG-CF @BBL P3C\";\"Bambu Support For PLA/PETG @BBL P3C\"",
+   "filament_cost": "31.99,63.98",
+   "printable_area": "0x0,256x0,256x256,0x256",
+   "printable_height": "260"
+  },
+  "placement_offset_mm": [
+   -0.0,
+   -0.001
+  ],
+  "placement_ok": true
+ },
+ "time_s": {
+  "total": 13565.4,
+  "model_print_header": 13121.0,
+  "start_end_sequence": 429.4,
+  "prime_tower": 3404.1,
+  "flush": 506.0,
+  "support": 1369.4,
+  "travel": 1555.2,
+  "print_without_start_end": 13135.9,
+  "by_feature": {
+   "Prime tower": 3404.1,
+   "Internal solid infill": 1755.7,
+   "Travel": 1555.2,
+   "Outer wall": 1427.2,
+   "Inner wall": 1270.5,
+   "Sparse infill": 1127.2,
+   "Support": 840.1,
+   "Flush": 506.0,
+   "Custom": 429.4,
+   "Bridge": 351.4,
+   "Support transition": 325.6,
+   "Support interface": 203.6,
+   "Overhang wall": 179.1,
+   "Top surface": 109.1,
+   "Gap infill": 48.6,
+   "Bottom surface": 33.1
+  },
+  "note": "slicer estimate; 'total' includes the P3C start/end sequence ('Custom', per plate) and the prime tower (per plate, shared when several parts share a plate); 'Undefined' (a duplicate of travel) is dropped"
+ },
+ "mass_g": {
+  "total": 59.921,
+  "model": 35.548,
+  "support_body": 4.956,
+  "support_interface": 1.254,
+  "support_transition": 0.691,
+  "support_total": 6.901,
+  "support_by_filament": {
+   "1": 5.6474,
+   "2": 1.2537
+  },
+  "support_filament_2": 1.254,
+  "prime_tower": 17.441,
+  "flush": 0.0,
+  "other": 0.03,
+  "part_plus_support": 42.449,
+  "by_filament": {
+   "1": {
+    "slicer_total_g": 52.701,
+    "from_gcode_g": 52.701,
+    "flush_g": 0.0,
+    "name": "Bambu PETG-CF @BBL P3C",
+    "density": 1.25
+   },
+   "2": {
+    "slicer_total_g": 7.22,
+    "from_gcode_g": 7.22,
+    "flush_g": 0.0,
+    "name": "Bambu Support For PLA/PETG @BBL P3C",
+    "density": 1.19
+   }
+  },
+  "by_class": {
+   "other": {
+    "1": 0.0301
+   },
+   "prime_tower": {
+    "1": 11.4757,
+    "2": 5.9658
+   },
+   "support_body": {
+    "1": 4.9562
+   },
+   "model": {
+    "1": 35.5478
+   },
+   "support_transition": {
+    "1": 0.6912
+   },
+   "support_interface": {
+    "2": 1.2537
+   }
+  },
+  "by_feature": {
+   "Prime tower": 17.4415,
+   "Inner wall": 8.2248,
+   "Outer wall": 7.8582,
+   "Internal solid infill": 6.7723,
+   "Sparse infill": 6.6861,
+   "Support": 4.9562,
+   "Floating vertical shell": 3.6506,
+   "Support interface": 1.2537,
+   "Bridge": 1.2117,
+   "Support transition": 0.6912,
+   "Top surface": 0.6317,
+   "Overhang wall": 0.1735,
+   "Gap infill": 0.1735,
+   "Bottom surface": 0.1654,
+   "Custom": 0.0301
+  },
+  "note": "from G-code extrusion moves (E>0 with XY travel, and every extruding G2/G3 arc) x filament density; 'total' is the slicer's own total incl. flush; 'part_plus_support' = what one part costs without the per-plate prime tower; support_total = body + interface + transition ('Support transition' is the part-filament layer between the support body and a support-filament interface); support_filament_2 = support material printed with filament 2 (Bambu Support For PLA/PETG in R)"
+ },
+ "slicer_extra": {
+  "layers": 326,
+  "max_z_mm": 65.2,
+  "tool_changes": 112,
+  "layers_with": {
+   "model": 326,
+   "support_body": 213,
+   "prime_tower": 217,
+   "support_interface": 110,
+   "support_transition": 105,
+   "other": 1
+  },
+  "extruding_arcs": 10085,
+  "filament_cost": {
+   "total": 2.148,
+   "part_plus_support": 1.398,
+   "price_per_kg": [
+    31.99,
+    63.98
+   ],
+   "note": "filament_cost of the Bambu presets (store price per kg, currency as in the preset)"
+  }
+ },
+ "alt": {
+  "profile_set": "R_plate",
+  "ok": true,
+  "process": "0.20mm Standard SO101-R_plate @BBL P3C",
+  "filaments": [
+   "Bambu PETG-CF @BBL P3C"
+  ],
+  "sec": 2.0,
+  "time_s": {
+   "total": 8395.9,
+   "print_without_start_end": 7966.6,
+   "prime_tower": 0.0,
+   "support": 701.2,
+   "start_end_sequence": 429.3
+  },
+  "mass_g": {
+   "total": 38.82,
+   "model": 35.548,
+   "support_body": 3.168,
+   "support_interface": 0.075,
+   "support_total": 3.243,
+   "prime_tower": 0,
+   "part_plus_support": 38.791
+  },
+  "tool_changes": 0,
+  "layers": 326,
+  "filament_cost": 1.241
+ },
+ "build_volume": {
+  "extent_print_mm": [
+   112.46,
+   109.96,
+   65.2
+  ],
+  "min_area_rect_mm": [
+   132.11,
+   83.12
+  ],
+  "min_area_rect_angle_deg": -139.3,
+  "build_volume_mm": [
+   256.0,
+   256.0,
+   260.0
+  ],
+  "height_mm": 65.2,
+  "fits_as_placed": true,
+  "fits": true,
+  "best_yaw_deg": 1.75,
+  "footprint_at_best_yaw_mm": [
+   110.5,
+   110.61
+  ],
+  "margin_mm": [
+   145.5,
+   145.4,
+   194.8
+  ],
+  "note": "fits = fits the printable volume at some yaw on the plate (best_yaw_deg, margins at that yaw); fits_as_placed = with the placement used for slicing (yaw as given)"
+ },
+ "geometry": {
+  "facets": {
+   "total_area_mm2": 23147.3,
+   "bed_contact_facets_mm2": 774.1,
+   "down_facing_mm2": 5614.9,
+   "overhang_lt45_mm2": 1561.1,
+   "overhang_lt30_mm2": 1283.5,
+   "flat_ceiling_lt5_mm2": 274.4,
+   "overhang_lt45_projected_mm2": 1437.4,
+   "overhang_lt30_projected_mm2": 1219.6,
+   "note": "slope = angle between surface and bed plane (0 = flat ceiling); bed faces excluded; true surface areas",
+   "patches_lt45": {
+    "count": 16,
+    "largest": [
+     {
+      "area_mm2": 1171.6,
+      "mean_slope_deg": 22.7,
+      "z_print": [
+       0.0,
+       22.3
+      ],
+      "centroid_part": [
+       -28.06,
+       -0.01,
+       58.14
+      ],
+      "on_patch_part": [
+       -34.72,
+       0.0,
+       45.44
+      ]
+     },
+     {
+      "area_mm2": 253.8,
+      "mean_slope_deg": 7.7,
+      "z_print": [
+       20.18,
+       21.66
+      ],
+      "centroid_part": [
+       -14.96,
+       53.96,
+       2.84
+      ],
+      "on_patch_part": [
+       -15.02,
+       68.4,
+       -0.81
+      ]
+     },
+     {
+      "area_mm2": 26.5,
+      "mean_slope_deg": 24.8,
+      "z_print": [
+       42.33,
+       43.86
+      ],
+      "centroid_part": [
+       7.82,
+       25.84,
+       8.95
+      ],
+      "on_patch_part": [
+       8.0,
+       25.58,
+       7.95
+      ]
+     },
+     {
+      "area_mm2": 19.8,
+      "mean_slope_deg": 0.0,
+      "z_print": [
+       20.18,
+       20.18
+      ],
+      "centroid_part": [
+       -15.02,
+       29.14,
+       10.69
+      ],
+      "on_patch_part": [
+       -15.02,
+       31.34,
+       10.45
+      ]
+     },
+     {
+      "area_mm2": 10.2,
+      "mean_slope_deg": 22.9,
+      "z_print": [
+       26.3,
+       26.78
+      ],
+      "centroid_part": [
+       -8.58,
+       80.78,
+       5.18
+      ],
+      "on_patch_part": [
+       -8.5,
+       80.02,
+       5.51
+      ]
+     },
+     {
+      "area_mm2": 10.2,
+      "mean_slope_deg": 22.9,
+      "z_print": [
+       46.3,
+       46.78
+      ],
+      "centroid_part": [
+       11.42,
+       80.78,
+       5.18
+      ],
+      "on_patch_part": [
+       11.5,
+       80.02,
+       5.51
+      ]
+     },
+     {
+      "area_mm2": 10.0,
+      "mean_slope_deg": 0.0,
+      "z_print": [
+       33.0,
+       33.0
+      ],
+      "centroid_part": [
+       -2.2,
+       -19.17,
+       24.35
+      ],
+      "on_patch_part": [
+       -2.2,
+       -18.65,
+       24.89
+      ]
+     },
+     {
+      "area_mm2": 10.0,
+      "mean_slope_deg": 0.0,
+      "z_print": [
+       41.1,
+       41.1
+      ],
+      "centroid_part": [
+       5.9,
+       -19.17,
+       24.35
+      ],
+      "on_patch_part": [
+       5.9,
+       -19.68,
+       23.81
+      ]
+     },
+     {
+      "area_mm2": 9.7,
+      "mean_slope_deg": 43.2,
+      "z_print": [
+       15.69,
+       19.09
+      ],
+      "centroid_part": [
+       -17.64,
+       17.44,
+       4.29
+      ],
+      "on_patch_part": [
+       -16.88,
+       17.37,
+       3.42
+      ]
+     },
+     {
+      "area_mm2": 8.9,
+      "mean_slope_deg": 22.7,
+      "z_print": [
+       39.42,
+       39.9
+      ],
+      "centroid_part": [
+       4.54,
+       -22.46,
+       24.34
+      ],
+      "on_patch_part": [
+       4.66,
+       -21.88,
+       23.98
+      ]
+     },
+     {
+      "area_mm2": 8.9,
+      "mean_slope_deg": 22.9,
+      "z_print": [
+       31.32,
+       31.8
+      ],
+      "centroid_part": [
+       -3.56,
+       -22.47,
+       24.35
+      ],
+      "on_patch_part": [
+       -3.44,
+       -21.88,
+       24.01
+      ]
+     },
+     {
+      "area_mm2": 7.8,
+      "mean_slope_deg": 6.5,
+      "z_print": [
+       60.03,
+       62.2
+      ],
+      "centroid_part": [
+       26.79,
+       -0.14,
+       11.85
+      ],
+      "on_patch_part": [
+       27.0,
+       -4.88,
+       11.82
+      ]
+     }
+    ]
+   }
+  },
+  "layers": {
+   "n_layers": 327,
+   "layer_h": 0.2,
+   "first_h": 0.2,
+   "px": 0.1,
+   "height_mm": 65.2,
+   "section_nonmanifold_points": 0,
+   "first_layer": {
+    "contact_area_mm2": 863.5,
+    "contact_hull_area_mm2": 939.6,
+    "contact_bbox_mm": [
+     36.1,
+     26.6
+    ],
+    "contact_area_exact_mm2": 862.4
+   },
+   "unsupported": {
+    "rule": "material of layer k farther than h/tan(angle) from layer k-1: areas from the exact sections (layer k minus layer k-1 grown by h/tan(angle)); components (bridges, islands, cantilevers), landing and columns from the raster (px 0.1 mm)",
+    "unsupported_lt45_mm2": 842.0,
+    "unsupported_lt_support_angle_mm2": 550.0,
+    "unsupported_lt45_raster_mm2": 823.7,
+    "unsupported_lt_support_angle_raster_mm2": 610.2,
+    "support_angle_deg": 30.0,
+    "support_lands_on_bed_mm2": 574.7,
+    "support_lands_on_model_mm2": 35.5,
+    "support_column_volume_mm3": 7527.7,
+    "support_column_note": "vertical columns from each unsupported pixel down to the bed or the part: an upper bound of support volume (tree supports use far less); a fast proxy for comparing designs/orientations",
+    "bridges": {
+     "count": 11,
+     "max_span_mm": 1.93,
+     "over_limit_count": 0,
+     "limit_mm": 10.0,
+     "longest": [
+      {
+       "kind": "bridge",
+       "area_mm2": 1.87,
+       "anchored_fraction": 0.4,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.4,
+        7.3
+       ],
+       "where": {
+        "part": [
+         -16.2,
+         0.01,
+         96.55
+        ],
+        "z_print": 19.0
+       },
+       "centroid": {
+        "part": [
+         -16.2,
+         0.01,
+         96.44
+        ],
+        "z_print": 19.0
+       },
+       "span_mm": 1.93
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 3.71,
+       "anchored_fraction": 0.46,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.7,
+        13.2
+       ],
+       "where": {
+        "part": [
+         -26.4,
+         0.01,
+         68.55
+        ],
+        "z_print": 8.8
+       },
+       "centroid": {
+        "part": [
+         -26.4,
+         0.01,
+         68.43
+        ],
+        "z_print": 8.8
+       },
+       "span_mm": 1.72
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 1.88,
+       "anchored_fraction": 0.44,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.4,
+        9.8
+       ],
+       "where": {
+        "part": [
+         -19.6,
+         -0.09,
+         87.15
+        ],
+        "z_print": 15.6
+       },
+       "centroid": {
+        "part": [
+         -19.6,
+         0.03,
+         87.09
+        ],
+        "z_print": 15.6
+       },
+       "span_mm": 1.67
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 5.17,
+       "anchored_fraction": 0.48,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.5,
+        17.5
+       ],
+       "where": {
+        "part": [
+         -33.2,
+         0.01,
+         49.85
+        ],
+        "z_print": 2.0
+       },
+       "centroid": {
+        "part": [
+         -33.2,
+         0.03,
+         49.74
+        ],
+        "z_print": 2.0
+       },
+       "span_mm": 1.59
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 2.3,
+       "anchored_fraction": 0.46,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.7,
+        11.7
+       ],
+       "where": {
+        "part": [
+         -23.0,
+         0.01,
+         77.85
+        ],
+        "z_print": 12.2
+       },
+       "centroid": {
+        "part": [
+         -23.0,
+         -0.07,
+         77.78
+        ],
+        "z_print": 12.2
+       },
+       "span_mm": 1.59
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 3.15,
+       "anchored_fraction": 0.76,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        0.9,
+        3.5
+       ],
+       "where": {
+        "part": [
+         4.6,
+         -24.19,
+         24.35
+        ],
+        "z_print": 39.8
+       },
+       "centroid": {
+        "part": [
+         4.6,
+         -22.49,
+         24.35
+        ],
+        "z_print": 39.8
+       },
+       "span_mm": 1.59
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 2.93,
+       "anchored_fraction": 0.47,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.4,
+        14.5
+       ],
+       "where": {
+        "part": [
+         -29.8,
+         0.01,
+         59.15
+        ],
+        "z_print": 5.4
+       },
+       "centroid": {
+        "part": [
+         -29.8,
+         0.01,
+         59.08
+        ],
+        "z_print": 5.4
+       },
+       "span_mm": 1.44
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 1.75,
+       "anchored_fraction": 0.83,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        0.5,
+        3.5
+       ],
+       "where": {
+        "part": [
+         -3.4,
+         -24.19,
+         24.35
+        ],
+        "z_print": 31.8
+       },
+       "centroid": {
+        "part": [
+         -3.4,
+         -22.49,
+         24.35
+        ],
+        "z_print": 31.8
+       },
+       "span_mm": 1.19
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 1.19,
+       "anchored_fraction": 0.9,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        3.6,
+        2.2
+       ],
+       "where": {
+        "part": [
+         -8.4,
+         81.61,
+         3.75
+        ],
+        "z_print": 26.8
+       },
+       "centroid": {
+        "part": [
+         -8.4,
+         80.78,
+         5.18
+        ],
+        "z_print": 26.8
+       },
+       "span_mm": 0.99
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 1.93,
+       "anchored_fraction": 0.92,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        6.0,
+        0.4
+       ],
+       "where": {
+        "part": [
+         8.6,
+         24.61,
+         9.35
+        ],
+        "z_print": 43.8
+       },
+       "centroid": {
+        "part": [
+         8.6,
+         24.6,
+         8.84
+        ],
+        "z_print": 43.8
+       },
+       "span_mm": 0.99
+      },
+      {
+       "kind": "bridge",
+       "area_mm2": 1.19,
+       "anchored_fraction": 0.9,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        3.6,
+        2.2
+       ],
+       "where": {
+        "part": [
+         11.6,
+         80.91,
+         4.95
+        ],
+        "z_print": 46.8
+       },
+       "centroid": {
+        "part": [
+         11.6,
+         80.78,
+         5.18
+        ],
+        "z_print": 46.8
+       },
+       "span_mm": 0.99
+      }
+     ]
+    },
+    "islands": {
+     "count": 1,
+     "area_mm2": 9.0,
+     "largest": [
+      {
+       "kind": "island",
+       "area_mm2": 9.0,
+       "anchored_fraction": 0.0,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        6.0,
+        1.5
+       ],
+       "where": {
+        "part": [
+         7.2,
+         27.01,
+         9.95
+        ],
+        "z_print": 42.4
+       },
+       "centroid": {
+        "part": [
+         7.2,
+         27.01,
+         9.0
+        ],
+        "z_print": 42.4
+       },
+       "reach_mm": 4.3
+      }
+     ]
+    },
+    "cantilevers": {
+     "count": 126,
+     "max_reach_mm": 59.89,
+     "longest": [
+      {
+       "kind": "cantilever",
+       "area_mm2": 211.83,
+       "anchored_fraction": 0.03,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        15.9,
+        60.7
+       ],
+       "where": {
+        "part": [
+         -15.0,
+         82.21,
+         4.65
+        ],
+        "z_print": 20.2
+       },
+       "centroid": {
+        "part": [
+         -15.0,
+         53.04,
+         2.72
+        ],
+        "z_print": 20.2
+       },
+       "reach_mm": 59.89
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 19.35,
+       "anchored_fraction": 0.05,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        1.5,
+        13.6
+       ],
+       "where": {
+        "part": [
+         -15.0,
+         36.31,
+         10.05
+        ],
+        "z_print": 20.2
+       },
+       "centroid": {
+        "part": [
+         -15.0,
+         29.22,
+         10.73
+        ],
+        "z_print": 20.2
+       },
+       "reach_mm": 13.9
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 8.12,
+       "anchored_fraction": 0.74,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        2.9,
+        2.8
+       ],
+       "where": {
+        "part": [
+         5.8,
+         -18.39,
+         24.35
+        ],
+        "z_print": 41.0
+       },
+       "centroid": {
+        "part": [
+         5.8,
+         -19.04,
+         24.35
+        ],
+        "z_print": 41.0
+       },
+       "reach_mm": 1.8
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 7.56,
+       "anchored_fraction": 0.75,
+       "support_lands_on_model_fraction": 1.0,
+       "extent_mm": [
+        2.7,
+        2.8
+       ],
+       "where": {
+        "part": [
+         -2.2,
+         -18.09,
+         24.35
+        ],
+        "z_print": 33.0
+       },
+       "centroid": {
+        "part": [
+         -2.2,
+         -19.04,
+         24.35
+        ],
+        "z_print": 33.0
+       },
+       "reach_mm": 1.7
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 1.9,
+       "anchored_fraction": 0.46,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.5,
+        6.8
+       ],
+       "where": {
+        "part": [
+         -30.0,
+         -0.59,
+         58.65
+        ],
+        "z_print": 5.2
+       },
+       "centroid": {
+        "part": [
+         -30.0,
+         -3.81,
+         58.54
+        ],
+        "z_print": 5.2
+       },
+       "reach_mm": 0.66
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 1.91,
+       "anchored_fraction": 0.46,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.5,
+        6.8
+       ],
+       "where": {
+        "part": [
+         -30.0,
+         0.61,
+         58.65
+        ],
+        "z_print": 5.2
+       },
+       "centroid": {
+        "part": [
+         -30.0,
+         3.82,
+         58.54
+        ],
+        "z_print": 5.2
+       },
+       "reach_mm": 0.66
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 1.12,
+       "anchored_fraction": 0.44,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        3.3,
+        1.8
+       ],
+       "where": {
+        "part": [
+         -14.8,
+         82.81,
+         5.15
+        ],
+        "z_print": 20.4
+       },
+       "centroid": {
+        "part": [
+         -14.8,
+         82.02,
+         6.19
+        ],
+        "z_print": 20.4
+       },
+       "reach_mm": 0.66
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 1.4,
+       "anchored_fraction": 0.46,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.5,
+        5.1
+       ],
+       "where": {
+        "part": [
+         -23.2,
+         -0.69,
+         77.35
+        ],
+        "z_print": 12.0
+       },
+       "centroid": {
+        "part": [
+         -23.2,
+         -3.05,
+         77.24
+        ],
+        "z_print": 12.0
+       },
+       "reach_mm": 0.61
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 1.4,
+       "anchored_fraction": 0.46,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.5,
+        5.1
+       ],
+       "where": {
+        "part": [
+         -23.2,
+         0.71,
+         77.35
+        ],
+        "z_print": 12.0
+       },
+       "centroid": {
+        "part": [
+         -23.2,
+         3.04,
+         77.24
+        ],
+        "z_print": 12.0
+       },
+       "reach_mm": 0.61
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 1.19,
+       "anchored_fraction": 0.45,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.4,
+        4.3
+       ],
+       "where": {
+        "part": [
+         -19.8,
+         0.71,
+         86.65
+        ],
+        "z_print": 15.4
+       },
+       "centroid": {
+        "part": [
+         -19.8,
+         2.72,
+         86.54
+        ],
+        "z_print": 15.4
+       },
+       "reach_mm": 0.61
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 32.64,
+       "anchored_fraction": 0.49,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        37.3,
+        27.9
+       ],
+       "where": {
+        "part": [
+         -35.0,
+         3.31,
+         7.65
+        ],
+        "z_print": 0.2
+       },
+       "centroid": {
+        "part": [
+         -35.0,
+         -0.01,
+         23.57
+        ],
+        "z_print": 0.2
+       },
+       "reach_mm": 0.6
+      },
+      {
+       "kind": "cantilever",
+       "area_mm2": 5.89,
+       "anchored_fraction": 0.49,
+       "support_lands_on_model_fraction": 0.0,
+       "extent_mm": [
+        0.3,
+        20.1
+       ],
+       "where": {
+        "part": [
+         -34.8,
+         7.11,
+         45.45
+        ],
+        "z_print": 0.4
+       },
+       "centroid": {
+        "part": [
+         -34.8,
+         0.01,
+         45.34
+        ],
+        "z_print": 0.4
+       },
+       "reach_mm": 0.6
+      }
+     ]
+    },
+    "regions": [
+     {
+      "volume_mm3": 68.114,
+      "layers": 108,
+      "z_print": [
+       0.2,
+       21.8
+      ],
+      "where": {
+       "part": [
+        -35.0,
+        3.31,
+        7.65
+       ],
+       "z_print": 0.2
+      },
+      "centroid": {
+       "part": [
+        -27.36,
+        -0.13,
+        63.17
+       ],
+       "z_print": 7.84
+      }
+     },
+     {
+      "volume_mm3": 42.662,
+      "layers": 3,
+      "z_print": [
+       20.2,
+       20.8
+      ],
+      "where": {
+       "part": [
+        -15.0,
+        82.21,
+        4.65
+       ],
+       "z_print": 20.2
+      },
+      "centroid": {
+       "part": [
+        -15.0,
+        53.24,
+        2.74
+       ],
+       "z_print": 20.2
+      }
+     },
+     {
+      "volume_mm3": 3.87,
+      "layers": 1,
+      "z_print": [
+       20.2,
+       20.4
+      ],
+      "where": {
+       "part": [
+        -15.0,
+        36.31,
+        10.05
+       ],
+       "z_print": 20.2
+      },
+      "centroid": {
+       "part": [
+        -15.0,
+        29.22,
+        10.73
+       ],
+       "z_print": 20.2
+      }
+     },
+     {
+      "volume_mm3": 1.8,
+      "layers": 1,
+      "z_print": [
+       42.4,
+       42.6
+      ],
+      "where": {
+       "part": [
+        7.2,
+        27.01,
+        9.95
+       ],
+       "z_print": 42.4
+      },
+      "centroid": {
+       "part": [
+        7.2,
+        27.01,
+        9.0
+       ],
+       "z_print": 42.4
+      }
+     },
+     {
+      "volume_mm3": 1.624,
+      "layers": 1,
+      "z_print": [
+       41.0,
+       41.2
+      ],
+      "where": {
+       "part": [
+        5.8,
+        -18.39,
+        24.35
+       ],
+       "z_print": 41.0
+      },
+      "centroid": {
+       "part": [
+        5.8,
+        -19.04,
+        24.35
+       ],
+       "z_print": 41.0
+      }
+     },
+     {
+      "volume_mm3": 1.512,
+      "layers": 1,
+      "z_print": [
+       33.0,
+       33.2
+      ],
+      "where": {
+       "part": [
+        -2.2,
+        -18.09,
+        24.35
+       ],
+       "z_print": 33.0
+      },
+      "centroid": {
+       "part": [
+        -2.2,
+        -19.04,
+        24.35
+       ],
+       "z_print": 33.0
+      }
+     },
+     {
+      "volume_mm3": 0.63,
+      "layers": 1,
+      "z_print": [
+       39.8,
+       40.0
+      ],
+      "where": {
+       "part": [
+        4.6,
+        -24.19,
+        24.35
+       ],
+       "z_print": 39.8
+      },
+      "centroid": {
+       "part": [
+        4.6,
+        -22.49,
+        24.35
+       ],
+       "z_print": 39.8
+      }
+     },
+     {
+      "volume_mm3": 0.49,
+      "layers": 2,
+      "z_print": [
+       31.6,
+       32.0
+      ],
+      "where": {
+       "part": [
+        -3.4,
+        -24.19,
+        24.35
+       ],
+       "z_print": 31.8
+      },
+      "centroid": {
+       "part": [
+        -3.46,
+        -22.49,
+        24.35
+       ],
+       "z_print": 31.74
+      }
+     },
+     {
+      "volume_mm3": 0.386,
+      "layers": 1,
+      "z_print": [
+       43.8,
+       44.0
+      ],
+      "where": {
+       "part": [
+        8.6,
+        24.61,
+        9.35
+       ],
+       "z_print": 43.8
+      },
+      "centroid": {
+       "part": [
+        8.6,
+        24.6,
+        8.84
+       ],
+       "z_print": 43.8
+      }
+     },
+     {
+      "volume_mm3": 0.238,
+      "layers": 1,
+      "z_print": [
+       26.8,
+       27.0
+      ],
+      "where": {
+       "part": [
+        -8.4,
+        81.61,
+        3.75
+       ],
+       "z_print": 26.8
+      },
+      "centroid": {
+       "part": [
+        -8.4,
+        80.78,
+        5.18
+       ],
+       "z_print": 26.8
+      }
+     },
+     {
+      "volume_mm3": 0.238,
+      "layers": 1,
+      "z_print": [
+       46.8,
+       47.0
+      ],
+      "where": {
+       "part": [
+        11.6,
+        80.91,
+        4.95
+       ],
+       "z_print": 46.8
+      },
+      "centroid": {
+       "part": [
+        11.6,
+        80.78,
+        5.18
+       ],
+       "z_print": 46.8
+      }
+     },
+     {
+      "volume_mm3": 0.05,
+      "layers": 1,
+      "z_print": [
+       24.4,
+       24.6
+      ],
+      "where": {
+       "part": [
+        -10.8,
+        0.01,
+        93.85
+       ],
+       "z_print": 24.4
+      },
+      "centroid": {
+       "part": [
+        -10.8,
+        0.01,
+        93.75
+       ],
+       "z_print": 24.4
+      }
+     }
+    ],
+    "bed_zone_unsupported_mm2": 45.6,
+    "bed_zone_unsupported_raster_mm2": 57.1,
+    "bed_zone_note": "unsupported area in layers starting below 1.0 mm: typically a fillet/round on a bed edge (the first layers overhang); a 45 deg chamfer prints clean"
+   },
+   "thin_walls": {
+    "rule": "exact layer sections: material that cannot hold a disc of diameter 0.84 mm (2 extrusion lines) (morphological opening), components >= 0.2 mm2 per layer reaching >= 0.5 mm from thick material; t = local width (shrinking-ball diameter along the boundary; exact for straight walls). kind 'wall': strip-shaped (two near-parallel sides, fill >= 0.7) over >= 5 layers with a steady width; 'pin': a round free-standing pin; 'neck': material narrowing between two thicker parts; 'taper': a wedge tip (knife edge, sharp vertical corner) or the thin tip of a sloped surface (cosmetic)",
+    "volume_mm3": 10.06,
+    "below_one_line_volume_mm3": 0.77,
+    "wall_count": 0,
+    "wall_volume_mm3": 0,
+    "wall_lt1line_volume_mm3": 0,
+    "neck_count": 0,
+    "neck_volume_mm3": 0,
+    "neck_lt1line_volume_mm3": 0,
+    "taper_volume_mm3": 10.06,
+    "taper_lt1line_volume_mm3": 0.77,
+    "regions_count": 12,
+    "regions": [
+     {
+      "kind": "taper",
+      "volume_mm3": 8.643,
+      "layers": 3,
+      "z_print": [
+       29.4,
+       30.0
+      ],
+      "where": {
+       "part": [
+        -5.7,
+        0.05,
+        37.63
+       ],
+       "z_print": 29.5
+      },
+      "centroid": {
+       "part": [
+        -5.6,
+        -0.12,
+        37.67
+       ],
+       "z_print": 29.6
+      },
+      "t_median_mm": 0.654,
+      "t_min_mm": 0.048,
+      "t_max_mm": 0.841,
+      "fill": 0.989,
+      "length_mm": 32.59,
+      "layer_width_min": 0.049,
+      "layer_width_max": 0.747,
+      "width_slope_mm_per_mm": -1.746,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "lt1line_volume_mm3": 0.313
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.25,
+      "layers": 6,
+      "z_print": [
+       22.0,
+       23.2
+      ],
+      "where": {
+       "part": [
+        -12.5,
+        21.2,
+        36.84
+       ],
+       "z_print": 22.7
+      },
+      "centroid": {
+       "part": [
+        -12.6,
+        21.32,
+        36.77
+       ],
+       "z_print": 22.6
+      },
+      "t_median_mm": 0.496,
+      "t_min_mm": 0.063,
+      "t_max_mm": 0.843,
+      "fill": 0.282,
+      "length_mm": 0.96,
+      "layer_width_min": 0.482,
+      "layer_width_max": 0.512,
+      "width_slope_mm_per_mm": 0.006,
+      "steady": true,
+      "kind_fractions": {
+       "wedge": 1.0
+      },
+      "lt1line_volume_mm3": 0.048
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.25,
+      "layers": 6,
+      "z_print": [
+       25.8,
+       27.0
+      ],
+      "where": {
+       "part": [
+        -8.7,
+        -21.62,
+        36.84
+       ],
+       "z_print": 26.5
+      },
+      "centroid": {
+       "part": [
+        -8.8,
+        -21.75,
+        36.77
+       ],
+       "z_print": 26.4
+      },
+      "t_median_mm": 0.492,
+      "t_min_mm": 0.072,
+      "t_max_mm": 0.842,
+      "fill": 0.282,
+      "length_mm": 0.96,
+      "layer_width_min": 0.484,
+      "layer_width_max": 0.499,
+      "width_slope_mm_per_mm": 0.001,
+      "steady": true,
+      "kind_fractions": {
+       "wedge": 1.0
+      },
+      "lt1line_volume_mm3": 0.048
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.219,
+      "layers": 5,
+      "z_print": [
+       20.2,
+       21.2
+      ],
+      "where": {
+       "part": [
+        -14.5,
+        35.99,
+        10.16
+       ],
+       "z_print": 20.7
+      },
+      "centroid": {
+       "part": [
+        -14.5,
+        36.05,
+        10.14
+       ],
+       "z_print": 20.7
+      },
+      "t_median_mm": 0.42,
+      "t_min_mm": 0.041,
+      "t_max_mm": 0.839,
+      "fill": 0.286,
+      "length_mm": 1.02,
+      "layer_width_min": 0.42,
+      "layer_width_max": 0.421,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "wedge": 1.0
+      },
+      "lt1line_volume_mm3": 0.055
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.105,
+      "layers": 1,
+      "z_print": [
+       2.0,
+       2.2
+      ],
+      "where": {
+       "part": [
+        -33.1,
+        0.43,
+        49.62
+       ],
+       "z_print": 2.1
+      },
+      "centroid": {
+       "part": [
+        -33.1,
+        -0.0,
+        49.65
+       ],
+       "z_print": 2.1
+      },
+      "t_median_mm": 0.518,
+      "t_min_mm": 0.417,
+      "t_max_mm": 0.842,
+      "fill": 0.449,
+      "length_mm": 1.54,
+      "layer_width_min": 0.518,
+      "layer_width_max": 0.518,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "lt1line_volume_mm3": 0.0
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.104,
+      "layers": 1,
+      "z_print": [
+       5.4,
+       5.6
+      ],
+      "where": {
+       "part": [
+        -29.7,
+        -0.46,
+        58.98
+       ],
+       "z_print": 5.5
+      },
+      "centroid": {
+       "part": [
+        -29.7,
+        -0.0,
+        59.02
+       ],
+       "z_print": 5.5
+      },
+      "t_median_mm": 0.474,
+      "t_min_mm": 0.354,
+      "t_max_mm": 0.838,
+      "fill": 0.426,
+      "length_mm": 1.63,
+      "layer_width_min": 0.474,
+      "layer_width_max": 0.474,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "lt1line_volume_mm3": 0.025
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.099,
+      "layers": 1,
+      "z_print": [
+       8.8,
+       9.0
+      ],
+      "where": {
+       "part": [
+        -26.3,
+        -0.48,
+        68.35
+       ],
+       "z_print": 8.9
+      },
+      "centroid": {
+       "part": [
+        -26.3,
+        -0.0,
+        68.38
+       ],
+       "z_print": 8.9
+      },
+      "t_median_mm": 0.423,
+      "t_min_mm": 0.291,
+      "t_max_mm": 0.838,
+      "fill": 0.397,
+      "length_mm": 1.72,
+      "layer_width_min": 0.423,
+      "layer_width_max": 0.423,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "neck": 1.0
+      },
+      "lt1line_volume_mm3": 0.037
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.093,
+      "layers": 1,
+      "z_print": [
+       12.2,
+       12.4
+      ],
+      "where": {
+       "part": [
+        -22.9,
+        -0.48,
+        77.72
+       ],
+       "z_print": 12.3
+      },
+      "centroid": {
+       "part": [
+        -22.9,
+        -0.0,
+        77.74
+       ],
+       "z_print": 12.3
+      },
+      "t_median_mm": 0.366,
+      "t_min_mm": 0.228,
+      "t_max_mm": 0.833,
+      "fill": 0.352,
+      "length_mm": 1.82,
+      "layer_width_min": 0.366,
+      "layer_width_max": 0.366,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "neck": 1.0
+      },
+      "lt1line_volume_mm3": 0.041
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.084,
+      "layers": 1,
+      "z_print": [
+       15.6,
+       15.8
+      ],
+      "where": {
+       "part": [
+        -19.5,
+        0.47,
+        87.09
+       ],
+       "z_print": 15.7
+      },
+      "centroid": {
+       "part": [
+        -19.5,
+        0.0,
+        87.1
+       ],
+       "z_print": 15.7
+      },
+      "t_median_mm": 0.301,
+      "t_min_mm": 0.166,
+      "t_max_mm": 0.833,
+      "fill": 0.316,
+      "length_mm": 1.89,
+      "layer_width_min": 0.301,
+      "layer_width_max": 0.301,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "neck": 1.0
+      },
+      "lt1line_volume_mm3": 0.04
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.073,
+      "layers": 1,
+      "z_print": [
+       19.0,
+       19.2
+      ],
+      "where": {
+       "part": [
+        -16.1,
+        -0.44,
+        96.47
+       ],
+       "z_print": 19.1
+      },
+      "centroid": {
+       "part": [
+        -16.1,
+        -0.0,
+        96.45
+       ],
+       "z_print": 19.1
+      },
+      "t_median_mm": 0.229,
+      "t_min_mm": 0.103,
+      "t_max_mm": 0.834,
+      "fill": 0.272,
+      "length_mm": 1.96,
+      "layer_width_min": 0.229,
+      "layer_width_max": 0.229,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "neck": 1.0
+      },
+      "lt1line_volume_mm3": 0.036
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.072,
+      "layers": 1,
+      "z_print": [
+       39.4,
+       39.6
+      ],
+      "where": {
+       "part": [
+        4.3,
+        -16.86,
+        32.07
+       ],
+       "z_print": 39.5
+      },
+      "centroid": {
+       "part": [
+        4.3,
+        -17.0,
+        32.07
+       ],
+       "z_print": 39.5
+      },
+      "t_median_mm": 0.229,
+      "t_min_mm": 0.229,
+      "t_max_mm": 0.834,
+      "fill": 0.416,
+      "length_mm": 1.82,
+      "layer_width_min": 0.229,
+      "layer_width_max": 0.229,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "lt1line_volume_mm3": 0.066
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.071,
+      "layers": 1,
+      "z_print": [
+       31.0,
+       31.2
+      ],
+      "where": {
+       "part": [
+        -4.1,
+        16.97,
+        34.32
+       ],
+       "z_print": 31.1
+      },
+      "centroid": {
+       "part": [
+        -4.1,
+        17.05,
+        34.32
+       ],
+       "z_print": 31.1
+      },
+      "t_median_mm": 0.166,
+      "t_min_mm": 0.165,
+      "t_max_mm": 0.829,
+      "fill": 0.395,
+      "length_mm": 2.32,
+      "layer_width_min": 0.166,
+      "layer_width_max": 0.166,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "lt1line_volume_mm3": 0.065
+     }
+    ]
+   },
+   "thin_gaps": {
+    "rule": "exact layer sections: empty space narrower than 0.8 mm (morphological closing), reaching at least 0.5 mm into the gap; w = local width (shrinking ball); < 0.4 mm will fuse. kind 'slot': strip-shaped over >= 5 layers with a steady width (a designed slit / clearance); 'pinch': two surfaces nearly touching (narrowest in the middle); 'apex': a wedge-shaped space (V-notch, sharp inner corner, teardrop roof: cosmetic); 'hole': a small round hole (see holes)",
+    "volume_mm3": 42.95,
+    "fuse_volume_mm3": 9.46,
+    "slot_count": 0,
+    "slot_volume_mm3": 0,
+    "slot_fuse_volume_mm3": 0,
+    "pinch_count": 0,
+    "pinch_fuse_volume_mm3": 0,
+    "apex_volume_mm3": 42.94,
+    "regions": [
+     {
+      "kind": "apex",
+      "volume_mm3": 3.424,
+      "layers": 2,
+      "z_print": [
+       8.4,
+       8.8
+      ],
+      "where": {
+       "part": [
+        -26.7,
+        4.81,
+        50.74
+       ],
+       "z_print": 8.5
+      },
+      "centroid": {
+       "part": [
+        -26.65,
+        0.0,
+        50.74
+       ],
+       "z_print": 8.55
+      },
+      "w_median_mm": 0.501,
+      "w_min_mm": 0.211,
+      "w_max_mm": 0.631,
+      "fill": 0.992,
+      "length_mm": 21.18,
+      "layer_width_min": 0.211,
+      "layer_width_max": 0.603,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.894
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 3.256,
+      "layers": 1,
+      "z_print": [
+       7.0,
+       7.2
+      ],
+      "where": {
+       "part": [
+        -28.1,
+        -4.9,
+        50.74
+       ],
+       "z_print": 7.1
+      },
+      "centroid": {
+       "part": [
+        -28.1,
+        0.0,
+        50.74
+       ],
+       "z_print": 7.1
+      },
+      "w_median_mm": 0.795,
+      "w_min_mm": 0.795,
+      "w_max_mm": 0.798,
+      "fill": 0.973,
+      "length_mm": 21.06,
+      "layer_width_min": 0.795,
+      "layer_width_max": 0.795,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.0
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 3.242,
+      "layers": 2,
+      "z_print": [
+       11.8,
+       12.2
+      ],
+      "where": {
+       "part": [
+        -23.3,
+        1.78,
+        60.14
+       ],
+       "z_print": 11.9
+      },
+      "centroid": {
+       "part": [
+        -23.24,
+        0.0,
+        60.14
+       ],
+       "z_print": 11.96
+      },
+      "w_median_mm": 0.532,
+      "w_min_mm": 0.251,
+      "w_max_mm": 0.65,
+      "fill": 0.99,
+      "length_mm": 18.31,
+      "layer_width_min": 0.251,
+      "layer_width_max": 0.643,
+      "width_slope_mm_per_mm": -1.958,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.916
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 3.207,
+      "layers": 2,
+      "z_print": [
+       15.2,
+       15.6
+      ],
+      "where": {
+       "part": [
+        -19.9,
+        1.12,
+        69.54
+       ],
+       "z_print": 15.3
+      },
+      "centroid": {
+       "part": [
+        -19.84,
+        0.0,
+        69.54
+       ],
+       "z_print": 15.36
+      },
+      "w_median_mm": 0.564,
+      "w_min_mm": 0.291,
+      "w_max_mm": 0.686,
+      "fill": 0.988,
+      "length_mm": 16.68,
+      "layer_width_min": 0.291,
+      "layer_width_max": 0.682,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.965
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 3.186,
+      "layers": 2,
+      "z_print": [
+       18.6,
+       19.0
+      ],
+      "where": {
+       "part": [
+        -16.5,
+        1.31,
+        78.93
+       ],
+       "z_print": 18.7
+      },
+      "centroid": {
+       "part": [
+        -16.44,
+        -0.0,
+        78.93
+       ],
+       "z_print": 18.76
+      },
+      "w_median_mm": 0.597,
+      "w_min_mm": 0.33,
+      "w_max_mm": 0.725,
+      "fill": 0.984,
+      "length_mm": 15.39,
+      "layer_width_min": 0.33,
+      "layer_width_max": 0.722,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 1.008
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 3.051,
+      "layers": 2,
+      "z_print": [
+       22.0,
+       22.4
+      ],
+      "where": {
+       "part": [
+        -13.1,
+        0.81,
+        88.33
+       ],
+       "z_print": 22.1
+      },
+      "centroid": {
+       "part": [
+        -13.03,
+        -0.0,
+        88.33
+       ],
+       "z_print": 22.17
+      },
+      "w_median_mm": 0.631,
+      "w_min_mm": 0.37,
+      "w_max_mm": 0.77,
+      "fill": 0.978,
+      "length_mm": 13.79,
+      "layer_width_min": 0.37,
+      "layer_width_max": 0.761,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 1.006
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 2.693,
+      "layers": 4,
+      "z_print": [
+       20.2,
+       21.0
+      ],
+      "where": {
+       "part": [
+        -14.9,
+        28.98,
+        9.68
+       ],
+       "z_print": 20.3
+      },
+      "centroid": {
+       "part": [
+        -14.77,
+        29.62,
+        9.76
+       ],
+       "z_print": 20.43
+      },
+      "w_median_mm": 0.391,
+      "w_min_mm": 0.041,
+      "w_max_mm": 0.806,
+      "fill": 0.976,
+      "length_mm": 13.99,
+      "layer_width_min": 0.042,
+      "layer_width_max": 0.532,
+      "width_slope_mm_per_mm": -0.809,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 1.206
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 2.607,
+      "layers": 1,
+      "z_print": [
+       10.4,
+       10.6
+      ],
+      "where": {
+       "part": [
+        -24.7,
+        -3.57,
+        60.14
+       ],
+       "z_print": 10.5
+      },
+      "centroid": {
+       "part": [
+        -24.7,
+        -0.0,
+        60.14
+       ],
+       "z_print": 10.5
+      },
+      "w_median_mm": 0.726,
+      "w_min_mm": 0.726,
+      "w_max_mm": 0.734,
+      "fill": 0.981,
+      "length_mm": 18.31,
+      "layer_width_min": 0.726,
+      "layer_width_max": 0.726,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.0
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 2.129,
+      "layers": 1,
+      "z_print": [
+       13.8,
+       14.0
+      ],
+      "where": {
+       "part": [
+        -21.3,
+        -0.12,
+        69.54
+       ],
+       "z_print": 13.9
+      },
+      "centroid": {
+       "part": [
+        -21.3,
+        0.0,
+        69.54
+       ],
+       "z_print": 13.9
+      },
+      "w_median_mm": 0.647,
+      "w_min_mm": 0.647,
+      "w_max_mm": 0.651,
+      "fill": 0.986,
+      "length_mm": 16.68,
+      "layer_width_min": 0.647,
+      "layer_width_max": 0.647,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.0
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 1.78,
+      "layers": 2,
+      "z_print": [
+       38.6,
+       39.0
+      ],
+      "where": {
+       "part": [
+        3.5,
+        -0.22,
+        0.96
+       ],
+       "z_print": 38.7
+      },
+      "centroid": {
+       "part": [
+        3.56,
+        -0.22,
+        5.45
+       ],
+       "z_print": 38.76
+      },
+      "w_median_mm": 0.58,
+      "w_min_mm": 0.311,
+      "w_max_mm": 0.703,
+      "fill": 0.975,
+      "length_mm": 9.0,
+      "layer_width_min": 0.311,
+      "layer_width_max": 0.703,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.554
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 1.69,
+      "layers": 1,
+      "z_print": [
+       17.2,
+       17.4
+      ],
+      "where": {
+       "part": [
+        -17.9,
+        -0.64,
+        78.93
+       ],
+       "z_print": 17.3
+      },
+      "centroid": {
+       "part": [
+        -17.9,
+        -0.0,
+        78.93
+       ],
+       "z_print": 17.3
+      },
+      "w_median_mm": 0.555,
+      "w_min_mm": 0.555,
+      "w_max_mm": 0.558,
+      "fill": 0.99,
+      "length_mm": 15.39,
+      "layer_width_min": 0.555,
+      "layer_width_max": 0.555,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.0
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 1.206,
+      "layers": 1,
+      "z_print": [
+       20.6,
+       20.8
+      ],
+      "where": {
+       "part": [
+        -14.5,
+        0.71,
+        88.33
+       ],
+       "z_print": 20.7
+      },
+      "centroid": {
+       "part": [
+        -14.5,
+        -0.0,
+        88.33
+       ],
+       "z_print": 20.7
+      },
+      "w_median_mm": 0.44,
+      "w_min_mm": 0.44,
+      "w_max_mm": 0.445,
+      "fill": 0.993,
+      "length_mm": 13.79,
+      "layer_width_min": 0.44,
+      "layer_width_max": 0.44,
+      "width_slope_mm_per_mm": 0.0,
+      "steady": true,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.0
+     }
+    ]
+   },
+   "holes": {
+    "rule": "enclosed empty regions of a layer running >= 3 layers (vertical holes); d = equal-area diameter (median over the hole); will_close < 1.0 mm, small < 2.0 mm (prints ~0.1-0.2 mm undersize: keep it if it is a self-tapping screw pilot); horizontal holes show up as bridges; voids < 0.05 mm2 (mesh slivers) and 1-2 layer cavity tips are only counted",
+    "count": 8,
+    "will_close": 0,
+    "small": 8,
+    "closed_in_gcode": 0,
+    "cavity_tips": 0,
+    "micro_voids": 0,
+    "list": [
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.5,
+      "d_eq_median_mm": 1.5,
+      "d_inscribed_min_mm": 1.39,
+      "length_mm": 5.0,
+      "z_print": [
+       20.4,
+       25.4
+      ],
+      "where": {
+       "part": [
+        -14.8,
+        0.01,
+        90.35
+       ],
+       "z_print": 20.4
+      },
+      "centroid": {
+       "part": [
+        -12.4,
+        0.0,
+        90.37
+       ],
+       "z_print": 22.8
+      },
+      "deposit_covered_max": 0.01,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.51,
+      "d_eq_median_mm": 1.51,
+      "d_inscribed_min_mm": 1.39,
+      "length_mm": 20.2,
+      "z_print": [
+       0.0,
+       20.2
+      ],
+      "where": {
+       "part": [
+        -35.2,
+        0.01,
+        39.15
+       ],
+       "z_print": 0.0
+      },
+      "centroid": {
+       "part": [
+        -25.2,
+        -0.01,
+        39.12
+       ],
+       "z_print": 10.0
+      },
+      "deposit_covered_max": 0.03,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.53,
+      "d_eq_median_mm": 1.55,
+      "d_inscribed_min_mm": 1.47,
+      "length_mm": 18.2,
+      "z_print": [
+       2.0,
+       20.2
+      ],
+      "where": {
+       "part": [
+        -32.2,
+        0.01,
+        48.25
+       ],
+       "z_print": 3.0
+      },
+      "centroid": {
+       "part": [
+        -24.2,
+        0.0,
+        45.39
+       ],
+       "z_print": 11.0
+      },
+      "deposit_covered_max": 0.02,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.53,
+      "d_eq_median_mm": 1.55,
+      "d_inscribed_min_mm": 1.47,
+      "length_mm": 16.6,
+      "z_print": [
+       5.4,
+       22.0
+      ],
+      "where": {
+       "part": [
+        -29.6,
+        0.01,
+        57.95
+       ],
+       "z_print": 5.6
+      },
+      "centroid": {
+       "part": [
+        -21.6,
+        0.0,
+        55.08
+       ],
+       "z_print": 13.6
+      },
+      "deposit_covered_max": 0.02,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.53,
+      "d_eq_median_mm": 1.55,
+      "d_inscribed_min_mm": 1.47,
+      "length_mm": 13.2,
+      "z_print": [
+       8.8,
+       22.0
+      ],
+      "where": {
+       "part": [
+        -26.2,
+        0.01,
+        67.45
+       ],
+       "z_print": 9.0
+      },
+      "centroid": {
+       "part": [
+        -19.9,
+        0.0,
+        65.11
+       ],
+       "z_print": 15.3
+      },
+      "deposit_covered_max": 0.01,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.53,
+      "d_eq_median_mm": 1.55,
+      "d_inscribed_min_mm": 1.47,
+      "length_mm": 11.4,
+      "z_print": [
+       12.2,
+       23.6
+      ],
+      "where": {
+       "part": [
+        -21.4,
+        0.01,
+        76.35
+       ],
+       "z_print": 13.8
+      },
+      "centroid": {
+       "part": [
+        -17.4,
+        0.0,
+        74.84
+       ],
+       "z_print": 17.8
+      },
+      "deposit_covered_max": 0.02,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 1.53,
+      "d_eq_median_mm": 1.55,
+      "d_inscribed_min_mm": 1.47,
+      "length_mm": 8.0,
+      "z_print": [
+       15.6,
+       23.6
+      ],
+      "where": {
+       "part": [
+        -18.0,
+        0.01,
+        85.65
+       ],
+       "z_print": 17.2
+      },
+      "centroid": {
+       "part": [
+        -15.7,
+        0.0,
+        84.86
+       ],
+       "z_print": 19.5
+      },
+      "deposit_covered_max": 0.02,
+      "closed_in_gcode": false,
+      "flag": "small"
+     },
+     {
+      "kind": "hole",
+      "d_eq_min_mm": 0.92,
+      "d_eq_median_mm": 1.55,
+      "d_inscribed_min_mm": 0.55,
+      "length_mm": 5.6,
+      "z_print": [
+       19.0,
+       24.6
+      ],
+      "where": {
+       "part": [
+        -15.4,
+        0.01,
+        95.45
+       ],
+       "z_print": 19.8
+      },
+      "centroid": {
+       "part": [
+        -13.58,
+        0.0,
+        94.74
+       ],
+       "z_print": 21.62
+      },
+      "deposit_covered_max": 0.02,
+      "closed_in_gcode": false,
+      "flag": "small"
+     }
+    ],
+    "smallest_ok": []
+   },
+   "thin_z": {
+    "rule": "vertical material runs shorter than 3 layers (0.6 mm): plates/fins too thin in Z",
+    "volume_mm3": 0.89,
+    "regions": [
+     {
+      "volume_mm3": 0.59,
+      "layers": 1,
+      "z_print": [
+       62.2,
+       62.4
+      ],
+      "where": {
+       "part": [
+        27.2,
+        12.81,
+        11.95
+       ],
+       "z_print": 62.4
+      },
+      "centroid": {
+       "part": [
+        27.2,
+        -0.19,
+        11.95
+       ],
+       "z_print": 62.4
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.2
+     },
+     {
+      "volume_mm3": 0.096,
+      "layers": 1,
+      "z_print": [
+       20.4,
+       20.6
+      ],
+      "where": {
+       "part": [
+        -14.6,
+        22.61,
+        14.55
+       ],
+       "z_print": 20.6
+      },
+      "centroid": {
+       "part": [
+        -14.6,
+        22.61,
+        14.1
+       ],
+       "z_print": 20.6
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.2
+     },
+     {
+      "volume_mm3": 0.076,
+      "layers": 1,
+      "z_print": [
+       21.8,
+       22.0
+      ],
+      "where": {
+       "part": [
+        -13.2,
+        0.61,
+        63.25
+       ],
+       "z_print": 22.0
+      },
+      "centroid": {
+       "part": [
+        -13.2,
+        -0.02,
+        63.48
+       ],
+       "z_print": 22.0
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.2
+     },
+     {
+      "volume_mm3": 0.076,
+      "layers": 1,
+      "z_print": [
+       23.4,
+       23.6
+      ],
+      "where": {
+       "part": [
+        -11.6,
+        0.61,
+        83.95
+       ],
+       "z_print": 23.6
+      },
+      "centroid": {
+       "part": [
+        -11.6,
+        -0.02,
+        84.18
+       ],
+       "z_print": 23.6
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.2
+     },
+     {
+      "volume_mm3": 0.054,
+      "layers": 1,
+      "z_print": [
+       20.0,
+       20.2
+      ],
+      "where": {
+       "part": [
+        -15.0,
+        0.01,
+        43.05
+       ],
+       "z_print": 20.2
+      },
+      "centroid": {
+       "part": [
+        -15.0,
+        -0.1,
+        42.83
+       ],
+       "z_print": 20.2
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.2
+     }
+    ]
+   },
+   "z_gaps": {
+    "rule": "empty runs of <= 0.4 mm in Z between material, at least 1 mm across (a flat clearance: the ceiling fuses with the floor)",
+    "area_mm2": 0,
+    "regions": []
+   },
+   "deposit": {
+    "rule": "G-code model extrusions rasterised (width from LINE_WIDTH) vs design section; lost = design within 0.75 mm of a wall farther than 0.15 mm from any extrusion; excess = extrusion farther than 0.15 mm outside the design; layer 1 lost is reported apart (elephant-foot compensation)",
+    "layers_compared": 326,
+    "lost_mm3": 0.38,
+    "lost_layer1_mm3": 0.0,
+    "excess_mm3": 0.0,
+    "lost_wall_mm3": 0,
+    "lost_edge_mm3": 0.166,
+    "lost_note": "lost regions: 'wall' = mostly inside strip-shaped thin walls (exact thin-wall analysis) over >= 5 layers: a thin wall the slicer drops or under-fills; 'edge' = sub-line tips of knife edges, sharp corners and sloped surfaces",
+    "lost_regions": [
+     {
+      "kind": "edge",
+      "volume_mm3": 0.072,
+      "layers": 1,
+      "in_thin_wall_fraction": 1.0,
+      "z_print": [
+       31.0,
+       31.2
+      ],
+      "where": {
+       "part": [
+        -4.2,
+        17.41,
+        34.35
+       ],
+       "z_print": 31.0
+      },
+      "centroid": {
+       "part": [
+        -4.2,
+        16.86,
+        34.3
+       ],
+       "z_print": 31.0
+      }
+     },
+     {
+      "kind": "edge",
+      "volume_mm3": 0.052,
+      "layers": 1,
+      "in_thin_wall_fraction": 1.0,
+      "z_print": [
+       39.4,
+       39.6
+      ],
+      "where": {
+       "part": [
+        4.2,
+        -16.69,
+        32.15
+       ],
+       "z_print": 39.4
+      },
+      "centroid": {
+       "part": [
+        4.2,
+        -16.89,
+        32.1
+       ],
+       "z_print": 39.4
+      }
+     },
+     {
+      "kind": "edge",
+      "volume_mm3": 0.022,
+      "layers": 1,
+      "in_thin_wall_fraction": 0.0,
+      "z_print": [
+       12.2,
+       12.4
+      ],
+      "where": {
+       "part": [
+        -23.0,
+        0.21,
+        77.75
+       ],
+       "z_print": 12.2
+      },
+      "centroid": {
+       "part": [
+        -23.0,
+        0.03,
+        77.78
+       ],
+       "z_print": 12.2
+      }
+     },
+     {
+      "kind": "edge",
+      "volume_mm3": 0.02,
+      "layers": 1,
+      "in_thin_wall_fraction": 0.0,
+      "z_print": [
+       15.6,
+       15.8
+      ],
+      "where": {
+       "part": [
+        -19.6,
+        0.21,
+        87.05
+       ],
+       "z_print": 15.6
+      },
+      "centroid": {
+       "part": [
+        -19.6,
+        0.03,
+        87.12
+       ],
+       "z_print": 15.6
+      }
+     }
+    ],
+    "excess_regions": []
+   }
+  },
+  "sec": 48.1,
+  "sec_vector": 8.0
+ },
+ "summary": {
+  "time_h": 3.768,
+  "time_print_h": 3.649,
+  "mass_total_g": 59.921,
+  "mass_model_g": 35.548,
+  "support_g": 6.901,
+  "support_interface_g": 1.254,
+  "support_transition_g": 0.691,
+  "support_filament_2_g": 1.254,
+  "prime_tower_g": 17.441,
+  "flush_g": 0.0,
+  "part_plus_support_g": 42.449,
+  "layers": 326,
+  "tool_changes": 112,
+  "filament_cost": 1.398,
+  "height_mm": 65.2,
+  "fits": true,
+  "fits_as_placed": true,
+  "first_layer_mm2": 863.5,
+  "overhang_lt45_mm2": 1561.1,
+  "overhang_lt30_mm2": 1283.5,
+  "unsupported_lt45_mm2": 842.0,
+  "unsupported_lt30_mm2": 550.0,
+  "bed_edge_overhang_mm2": 45.6,
+  "support_on_model_mm2": 35.5,
+  "support_column_mm3": 7527.7,
+  "bridges": 11,
+  "max_bridge_mm": 1.93,
+  "bridges_over_10mm": 0,
+  "islands": 1,
+  "island_mm2": 9.0,
+  "max_ledge_mm": 59.89,
+  "thin_wall_mm3": 0,
+  "thin_wall_lt1line_mm3": 0,
+  "thin_walls": 0,
+  "thin_taper_mm3": 10.06,
+  "thin_neck_lt1line_mm3": 0,
+  "gap_slots": 0,
+  "gap_slot_mm3": 0,
+  "gap_slot_fuse_mm3": 0,
+  "gap_pinches": 0,
+  "gap_pinch_fuse_mm3": 0,
+  "gap_mm3": 42.95,
+  "z_gap_mm2": 0,
+  "holes": 8,
+  "holes_will_close": 0,
+  "holes_small": 8,
+  "thin_z_mm3": 0.89,
+  "gcode_lost_mm3": 0.38,
+  "gcode_lost_wall_mm3": 0,
+  "gcode_excess_mm3": 0.0,
+  "alt_R_plate_time_h": 2.332,
+  "alt_R_plate_mass_total_g": 38.82,
+  "alt_R_plate_support_g": 3.243,
+  "flags": {
+   "critical": 0,
+   "major": 2,
+   "minor": 2,
+   "info": 3
+  }
+ },
+ "flags": [
+  {
+   "severity": "major",
+   "code": "island",
+   "text": "1 island(s) starting in mid-air, 9.0 mm2 (largest 9.0 mm2 at part [7.2, 27.01, 9.95], z_print 42.4): needs support",
+   "value": 9.0
+  },
+  {
+   "severity": "major",
+   "code": "ledge",
+   "text": "abrupt ledge: up to 59.89 mm unsupported within one layer (part [-15.0, 82.21, 4.65], z_print 20.2): needs support",
+   "value": 59.89
+  },
+  {
+   "severity": "minor",
+   "code": "support_on_part",
+   "text": "support would rest on the part over 35.5 mm2 (scars, harder removal)",
+   "value": 35.5
+  },
+  {
+   "severity": "minor",
+   "code": "bed_edge_round",
+   "text": "45.6 mm2 overhang in the first mm above the bed: a fillet on a bed edge (edges droop/curl); a 45 deg chamfer prints clean",
+   "value": 45.6
+  },
+  {
+   "severity": "info",
+   "code": "needs_support",
+   "text": "504.4 mm2 overhang steeper than the 30.0 deg support threshold (slicer support 6.901 g)",
+   "value": 504.4
+  },
+  {
+   "severity": "info",
+   "code": "hole_small",
+   "text": "8 vertical hole(s) 1-2 mm: print ~0.1-0.2 mm undersize; a self-tapping screw pilot is meant to be tight: keep it (check other holes)",
+   "value": 8
+  },
+  {
+   "severity": "info",
+   "code": "prime_tower",
+   "text": "prime tower 17.441 g / 3404.1 s for 1.254 g of support filament (interface; per plate, shared on a full plate; R_plate avoids it)",
+   "value": 17.441
+  }
+ ],
+ "sec": 54.9,
+ "figure": "slice_optB.png"
+}

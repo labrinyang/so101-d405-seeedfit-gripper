@@ -1,0 +1,1005 @@
+{
+ "name": "ring",
+ "tool": "slice_check.py v2 (scripts/v4)",
+ "created": "2026-12-05 22:53:02",
+ "input": {
+  "stl": "FitTest_Ring_OptB_print_orientation.stl",
+  "faces": 5290,
+  "watertight": true,
+  "volume_mm3": 4428.3,
+  "area_mm2": 3562.2,
+  "bodies": 1
+ },
+ "orientation": {
+  "up_given": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "up_used": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "snapped": true,
+  "yaw_deg": 0.0,
+  "T_part_to_bed": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    128.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    128.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    -0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "note": "bed coordinates = T @ part coordinates; z = 0 is the bed; the slicer keeps this placement"
+ },
+ "slicer": {
+  "ok": true,
+  "return_code": 0,
+  "message": "Success.",
+  "warning": null,
+  "sec": 2.6,
+  "bambu_studio": "02.09.02.62",
+  "profile_set": "R",
+  "machine": "Bambu Lab P3C 0.4 nozzle",
+  "process": "0.20mm Standard SO101-R @BBL P3C",
+  "process_base": "0.20mm Standard @BBL P3C",
+  "filaments": [
+   "Bambu PETG-CF @BBL P3C",
+   "Bambu Support For PLA/PETG @BBL P3C"
+  ],
+  "process_overrides": {
+   "layer_height": "0.2",
+   "wall_loops": "2",
+   "top_shell_layers": "8",
+   "bottom_shell_layers": "8",
+   "sparse_infill_density": "10%",
+   "sparse_infill_pattern": "gyroid",
+   "enable_support": "1",
+   "support_type": "tree(auto)",
+   "support_filament": "0",
+   "support_interface_filament": "2",
+   "curr_bed_type": "Textured PEI Plate",
+   "support_top_z_distance": "0",
+   "support_interface_spacing": "0",
+   "support_interface_pattern": "rectilinear_interlaced",
+   "independent_support_layer_height": "0"
+  },
+  "settings": {
+   "layer_height": "0.2",
+   "initial_layer_print_height": "0.2",
+   "wall_loops": "2",
+   "top_shell_layers": "8",
+   "bottom_shell_layers": "8",
+   "top_shell_thickness": "1",
+   "sparse_infill_density": "10%",
+   "sparse_infill_pattern": "gyroid",
+   "wall_generator": "classic",
+   "outer_wall_line_width": "0.42",
+   "inner_wall_line_width": "0.45",
+   "sparse_infill_line_width": "0.45",
+   "internal_solid_infill_line_width": "0.42",
+   "top_surface_line_width": "0.42",
+   "initial_layer_line_width": "0.5",
+   "enable_support": "1",
+   "support_type": "tree(auto)",
+   "support_style": "default",
+   "support_threshold_angle": "30",
+   "support_on_build_plate_only": "0",
+   "support_filament": "0",
+   "support_interface_filament": "2",
+   "support_top_z_distance": "0",
+   "support_bottom_z_distance": "0.2",
+   "support_interface_spacing": "0",
+   "support_interface_top_layers": "2",
+   "support_object_xy_distance": "0.35",
+   "enable_prime_tower": "1",
+   "curr_bed_type": "Textured PEI Plate",
+   "elefant_foot_compensation": "0.18",
+   "filament_type": "PETG-CF;PLA",
+   "filament_density": "1.25,1.19",
+   "filament_flow_ratio": "0.95,1",
+   "filament_max_volumetric_speed": "6,6",
+   "nozzle_diameter": "0.4",
+   "nozzle_temperature": "255,220",
+   "printer_settings_id": "Bambu Lab P3C 0.4 nozzle",
+   "print_settings_id": "0.20mm Standard SO101-R @BBL P3C",
+   "filament_settings_id": "\"Bambu PETG-CF @BBL P3C\";\"Bambu Support For PLA/PETG @BBL P3C\"",
+   "filament_cost": "31.99,63.98",
+   "printable_area": "0x0,256x0,256x256,0x256",
+   "printable_height": "260"
+  },
+  "placement_offset_mm": [
+   -0.054,
+   0.0
+  ],
+  "placement_ok": true
+ },
+ "time_s": {
+  "total": 1245.1,
+  "model_print_header": 801.0,
+  "start_end_sequence": 429.3,
+  "prime_tower": 0.0,
+  "flush": 15.0,
+  "support": 0,
+  "travel": 86.4,
+  "print_without_start_end": 815.8,
+  "by_feature": {
+   "Custom": 429.3,
+   "Internal solid infill": 275.0,
+   "Outer wall": 159.5,
+   "Inner wall": 120.3,
+   "Travel": 86.4,
+   "Bridge": 44.8,
+   "Sparse infill": 44.4,
+   "Bottom surface": 24.9,
+   "Gap infill": 23.4,
+   "Top surface": 22.7,
+   "Flush": 15.0
+  },
+  "note": "slicer estimate; 'total' includes the P3C start/end sequence ('Custom', per plate) and the prime tower (per plate, shared when several parts share a plate); 'Undefined' (a duplicate of travel) is dropped"
+ },
+ "mass_g": {
+  "total": 4.14,
+  "model": 4.11,
+  "support_body": 0,
+  "support_interface": 0,
+  "support_transition": 0,
+  "support_total": 0,
+  "support_by_filament": {},
+  "support_filament_2": 0.0,
+  "prime_tower": 0,
+  "flush": 0.0,
+  "other": 0.03,
+  "part_plus_support": 4.11,
+  "by_filament": {
+   "1": {
+    "slicer_total_g": 4.14,
+    "from_gcode_g": 4.14,
+    "flush_g": 0.0,
+    "name": "Bambu PETG-CF @BBL P3C",
+    "density": 1.25
+   }
+  },
+  "by_class": {
+   "other": {
+    "1": 0.0301
+   },
+   "model": {
+    "1": 4.11
+   }
+  },
+  "by_feature": {
+   "Internal solid infill": 1.3114,
+   "Outer wall": 0.9597,
+   "Inner wall": 0.7559,
+   "Floating vertical shell": 0.3369,
+   "Sparse infill": 0.2507,
+   "Bridge": 0.1643,
+   "Top surface": 0.133,
+   "Gap infill": 0.1073,
+   "Bottom surface": 0.0908,
+   "Custom": 0.0301
+  },
+  "note": "from G-code extrusion moves (E>0 with XY travel, and every extruding G2/G3 arc) x filament density; 'total' is the slicer's own total incl. flush; 'part_plus_support' = what one part costs without the per-plate prime tower; support_total = body + interface + transition ('Support transition' is the part-filament layer between the support body and a support-filament interface); support_filament_2 = support material printed with filament 2 (Bambu Support For PLA/PETG in R)"
+ },
+ "slicer_extra": {
+  "layers": 35,
+  "max_z_mm": 7.0,
+  "tool_changes": 0,
+  "layers_with": {
+   "model": 35,
+   "other": 1
+  },
+  "extruding_arcs": 0,
+  "filament_cost": {
+   "total": 0.132,
+   "part_plus_support": 0.131,
+   "price_per_kg": [
+    31.99,
+    63.98
+   ],
+   "note": "filament_cost of the Bambu presets (store price per kg, currency as in the preset)"
+  }
+ },
+ "build_volume": {
+  "extent_print_mm": [
+   34.0,
+   48.72,
+   7.0
+  ],
+  "min_area_rect_mm": [
+   48.72,
+   34.0
+  ],
+  "min_area_rect_angle_deg": -90.0,
+  "build_volume_mm": [
+   256.0,
+   256.0,
+   260.0
+  ],
+  "height_mm": 7.0,
+  "fits_as_placed": true,
+  "fits": true,
+  "best_yaw_deg": 0.0,
+  "footprint_at_best_yaw_mm": [
+   34.0,
+   48.72
+  ],
+  "margin_mm": [
+   222.0,
+   207.3,
+   253.0
+  ],
+  "note": "fits = fits the printable volume at some yaw on the plate (best_yaw_deg, margins at that yaw); fits_as_placed = with the placement used for slicing (yaw as given)"
+ },
+ "geometry": {
+  "facets": {
+   "total_area_mm2": 3562.2,
+   "bed_contact_facets_mm2": 658.5,
+   "down_facing_mm2": 348.3,
+   "overhang_lt45_mm2": 4.1,
+   "overhang_lt30_mm2": 2.8,
+   "flat_ceiling_lt5_mm2": 0.4,
+   "overhang_lt45_projected_mm2": 3.7,
+   "overhang_lt30_projected_mm2": 2.6,
+   "note": "slope = angle between surface and bed plane (0 = flat ceiling); bed faces excluded; true surface areas",
+   "patches_lt45": {
+    "count": 1,
+    "largest": [
+     {
+      "area_mm2": 4.1,
+      "mean_slope_deg": 21.9,
+      "z_print": [
+       0.76,
+       4.46
+      ],
+      "centroid_part": [
+       9.15,
+       -0.36,
+       2.02
+      ],
+      "on_patch_part": [
+       9.12,
+       -8.21,
+       3.34
+      ]
+     }
+    ]
+   }
+  },
+  "layers": {
+   "n_layers": 35,
+   "layer_h": 0.2,
+   "first_h": 0.2,
+   "px": 0.1,
+   "height_mm": 7.0,
+   "section_nonmanifold_points": 0,
+   "first_layer": {
+    "contact_area_mm2": 659.0,
+    "contact_hull_area_mm2": 1563.9,
+    "contact_bbox_mm": [
+     33.9,
+     47.9
+    ],
+    "contact_area_exact_mm2": 658.8
+   },
+   "unsupported": {
+    "rule": "material of layer k farther than h/tan(angle) from layer k-1: areas from the exact sections (layer k minus layer k-1 grown by h/tan(angle)); components (bridges, islands, cantilevers), landing and columns from the raster (px 0.1 mm)",
+    "unsupported_lt45_mm2": 0.0,
+    "unsupported_lt_support_angle_mm2": 0.0,
+    "unsupported_lt45_raster_mm2": 0.0,
+    "unsupported_lt_support_angle_raster_mm2": 0.0,
+    "support_angle_deg": 30.0,
+    "support_lands_on_bed_mm2": 0.0,
+    "support_lands_on_model_mm2": 0.0,
+    "support_column_volume_mm3": 0.0,
+    "support_column_note": "vertical columns from each unsupported pixel down to the bed or the part: an upper bound of support volume (tree supports use far less); a fast proxy for comparing designs/orientations",
+    "bridges": {
+     "count": 0,
+     "max_span_mm": 0,
+     "over_limit_count": 0,
+     "limit_mm": 10.0,
+     "longest": []
+    },
+    "islands": {
+     "count": 0,
+     "area_mm2": 0,
+     "largest": []
+    },
+    "cantilevers": {
+     "count": 0,
+     "max_reach_mm": 0,
+     "longest": []
+    },
+    "regions": [],
+    "bed_zone_unsupported_mm2": 0.0,
+    "bed_zone_unsupported_raster_mm2": 0.0,
+    "bed_zone_note": "unsupported area in layers starting below 1.0 mm: typically a fillet/round on a bed edge (the first layers overhang); a 45 deg chamfer prints clean"
+   },
+   "thin_walls": {
+    "rule": "exact layer sections: material that cannot hold a disc of diameter 0.84 mm (2 extrusion lines) (morphological opening), components >= 0.2 mm2 per layer reaching >= 0.5 mm from thick material; t = local width (shrinking-ball diameter along the boundary; exact for straight walls). kind 'wall': strip-shaped (two near-parallel sides, fill >= 0.7) over >= 5 layers with a steady width; 'pin': a round free-standing pin; 'neck': material narrowing between two thicker parts; 'taper': a wedge tip (knife edge, sharp vertical corner) or the thin tip of a sloped surface (cosmetic)",
+    "volume_mm3": 0.5,
+    "below_one_line_volume_mm3": 0.1,
+    "wall_count": 0,
+    "wall_volume_mm3": 0,
+    "wall_lt1line_volume_mm3": 0,
+    "neck_count": 0,
+    "neck_volume_mm3": 0,
+    "neck_lt1line_volume_mm3": 0,
+    "taper_volume_mm3": 0.5,
+    "taper_lt1line_volume_mm3": 0.1,
+    "regions_count": 2,
+    "regions": [
+     {
+      "kind": "taper",
+      "volume_mm3": 0.251,
+      "layers": 6,
+      "z_print": [
+       4.6,
+       5.8
+      ],
+      "where": {
+       "part": [
+        -15.87,
+        -21.69,
+        5.1
+       ],
+       "z_print": 5.1
+      },
+      "centroid": {
+       "part": [
+        -15.77,
+        -21.89,
+        5.2
+       ],
+       "z_print": 5.2
+      },
+      "t_median_mm": 0.505,
+      "t_min_mm": 0.063,
+      "t_max_mm": 1.05,
+      "fill": 0.253,
+      "length_mm": 0.98,
+      "layer_width_min": 0.493,
+      "layer_width_max": 0.556,
+      "width_slope_mm_per_mm": -0.014,
+      "steady": true,
+      "kind_fractions": {
+       "wedge": 1.0
+      },
+      "lt1line_volume_mm3": 0.048
+     },
+     {
+      "kind": "taper",
+      "volume_mm3": 0.25,
+      "layers": 6,
+      "z_print": [
+       0.8,
+       2.0
+      ],
+      "where": {
+       "part": [
+        -15.84,
+        21.04,
+        1.5
+       ],
+       "z_print": 1.5
+      },
+      "centroid": {
+       "part": [
+        -15.77,
+        21.17,
+        1.4
+       ],
+       "z_print": 1.4
+      },
+      "t_median_mm": 0.494,
+      "t_min_mm": 0.054,
+      "t_max_mm": 0.841,
+      "fill": 0.281,
+      "length_mm": 0.95,
+      "layer_width_min": 0.485,
+      "layer_width_max": 0.504,
+      "width_slope_mm_per_mm": 0.002,
+      "steady": true,
+      "kind_fractions": {
+       "wedge": 1.0
+      },
+      "lt1line_volume_mm3": 0.048
+     }
+    ]
+   },
+   "thin_gaps": {
+    "rule": "exact layer sections: empty space narrower than 0.8 mm (morphological closing), reaching at least 0.5 mm into the gap; w = local width (shrinking ball); < 0.4 mm will fuse. kind 'slot': strip-shaped over >= 5 layers with a steady width (a designed slit / clearance); 'pinch': two surfaces nearly touching (narrowest in the middle); 'apex': a wedge-shaped space (V-notch, sharp inner corner, teardrop roof: cosmetic); 'hole': a small round hole (see holes)",
+    "volume_mm3": 3.41,
+    "fuse_volume_mm3": 1.05,
+    "slot_count": 0,
+    "slot_volume_mm3": 0,
+    "slot_fuse_volume_mm3": 0,
+    "pinch_count": 0,
+    "pinch_fuse_volume_mm3": 0,
+    "apex_volume_mm3": 3.41,
+    "regions": [
+     {
+      "kind": "apex",
+      "volume_mm3": 1.157,
+      "layers": 2,
+      "z_print": [
+       3.8,
+       4.2
+      ],
+      "where": {
+       "part": [
+        6.9,
+        21.05,
+        3.9
+       ],
+       "z_print": 3.9
+      },
+      "centroid": {
+       "part": [
+        6.9,
+        20.69,
+        3.96
+       ],
+       "z_print": 3.96
+      },
+      "w_median_mm": 0.582,
+      "w_min_mm": 0.312,
+      "w_max_mm": 0.704,
+      "fill": 0.934,
+      "length_mm": 6.05,
+      "layer_width_min": 0.312,
+      "layer_width_max": 0.704,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.363
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 0.862,
+      "layers": 2,
+      "z_print": [
+       3.8,
+       4.2
+      ],
+      "where": {
+       "part": [
+        -13.6,
+        20.08,
+        3.9
+       ],
+       "z_print": 3.9
+      },
+      "centroid": {
+       "part": [
+        -13.6,
+        19.96,
+        3.96
+       ],
+       "z_print": 3.96
+      },
+      "w_median_mm": 0.581,
+      "w_min_mm": 0.312,
+      "w_max_mm": 0.755,
+      "fill": 0.911,
+      "length_mm": 4.62,
+      "layer_width_min": 0.312,
+      "layer_width_max": 0.704,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.273
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 0.365,
+      "layers": 2,
+      "z_print": [
+       6.2,
+       6.6
+      ],
+      "where": {
+       "part": [
+        6.9,
+        -16.9,
+        6.3
+       ],
+       "z_print": 6.3
+      },
+      "centroid": {
+       "part": [
+        6.9,
+        -17.46,
+        6.36
+       ],
+       "z_print": 6.36
+      },
+      "w_median_mm": 0.528,
+      "w_min_mm": 0.255,
+      "w_max_mm": 0.647,
+      "fill": 0.922,
+      "length_mm": 2.2,
+      "layer_width_min": 0.255,
+      "layer_width_max": 0.647,
+      "width_slope_mm_per_mm": -1.958,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.109
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 0.365,
+      "layers": 2,
+      "z_print": [
+       6.2,
+       6.6
+      ],
+      "where": {
+       "part": [
+        -13.6,
+        -18.02,
+        6.3
+       ],
+       "z_print": 6.3
+      },
+      "centroid": {
+       "part": [
+        -13.6,
+        -17.46,
+        6.36
+       ],
+       "z_print": 6.36
+      },
+      "w_median_mm": 0.528,
+      "w_min_mm": 0.255,
+      "w_max_mm": 0.647,
+      "fill": 0.922,
+      "length_mm": 2.2,
+      "layer_width_min": 0.255,
+      "layer_width_max": 0.647,
+      "width_slope_mm_per_mm": -1.958,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.109
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 0.329,
+      "layers": 2,
+      "z_print": [
+       2.4,
+       2.8
+      ],
+      "where": {
+       "part": [
+        6.9,
+        17.33,
+        2.5
+       ],
+       "z_print": 2.5
+      },
+      "centroid": {
+       "part": [
+        6.9,
+        16.84,
+        2.56
+       ],
+       "z_print": 2.56
+      },
+      "w_median_mm": 0.527,
+      "w_min_mm": 0.255,
+      "w_max_mm": 0.647,
+      "fill": 0.915,
+      "length_mm": 2.0,
+      "layer_width_min": 0.255,
+      "layer_width_max": 0.647,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.099
+     },
+     {
+      "kind": "apex",
+      "volume_mm3": 0.329,
+      "layers": 2,
+      "z_print": [
+       2.4,
+       2.8
+      ],
+      "where": {
+       "part": [
+        -13.6,
+        15.85,
+        2.5
+       ],
+       "z_print": 2.5
+      },
+      "centroid": {
+       "part": [
+        -13.6,
+        16.84,
+        2.56
+       ],
+       "z_print": 2.56
+      },
+      "w_median_mm": 0.527,
+      "w_min_mm": 0.255,
+      "w_max_mm": 0.647,
+      "fill": 0.915,
+      "length_mm": 2.0,
+      "layer_width_min": 0.255,
+      "layer_width_max": 0.647,
+      "width_slope_mm_per_mm": -1.959,
+      "steady": false,
+      "kind_fractions": {
+       "strip": 1.0
+      },
+      "fuse_volume_mm3": 0.099
+     }
+    ]
+   },
+   "holes": {
+    "rule": "enclosed empty regions of a layer running >= 3 layers (vertical holes); d = equal-area diameter (median over the hole); will_close < 1.0 mm, small < 2.0 mm (prints ~0.1-0.2 mm undersize: keep it if it is a self-tapping screw pilot); horizontal holes show up as bridges; voids < 0.05 mm2 (mesh slivers) and 1-2 layer cavity tips are only counted",
+    "count": 0,
+    "will_close": 0,
+    "small": 0,
+    "closed_in_gcode": 0,
+    "cavity_tips": 0,
+    "micro_voids": 0,
+    "list": [],
+    "smallest_ok": []
+   },
+   "thin_z": {
+    "rule": "vertical material runs shorter than 3 layers (0.6 mm): plates/fins too thin in Z",
+    "volume_mm3": 3.25,
+    "regions": [
+     {
+      "volume_mm3": 0.72,
+      "layers": 1,
+      "z_print": [
+       0.2,
+       0.4
+      ],
+      "where": {
+       "part": [
+        -13.57,
+        17.37,
+        0.4
+       ],
+       "z_print": 0.4
+      },
+      "centroid": {
+       "part": [
+        -13.57,
+        16.82,
+        0.4
+       ],
+       "z_print": 0.4
+      },
+      "t_min_mm": 0.4,
+      "t_median_mm": 0.4
+     },
+     {
+      "volume_mm3": 0.72,
+      "layers": 1,
+      "z_print": [
+       0.2,
+       0.4
+      ],
+      "where": {
+       "part": [
+        6.93,
+        16.27,
+        0.4
+       ],
+       "z_print": 0.4
+      },
+      "centroid": {
+       "part": [
+        6.93,
+        16.82,
+        0.4
+       ],
+       "z_print": 0.4
+      },
+      "t_min_mm": 0.4,
+      "t_median_mm": 0.4
+     },
+     {
+      "volume_mm3": 0.52,
+      "layers": 2,
+      "z_print": [
+       0.0,
+       0.4
+      ],
+      "where": {
+       "part": [
+        5.23,
+        18.77,
+        0.4
+       ],
+       "z_print": 0.4
+      },
+      "centroid": {
+       "part": [
+        5.23,
+        20.42,
+        0.33
+       ],
+       "z_print": 0.33
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.3
+     },
+     {
+      "volume_mm3": 0.416,
+      "layers": 2,
+      "z_print": [
+       0.0,
+       0.4
+      ],
+      "where": {
+       "part": [
+        8.53,
+        18.97,
+        0.2
+       ],
+       "z_print": 0.2
+      },
+      "centroid": {
+       "part": [
+        8.53,
+        20.42,
+        0.27
+       ],
+       "z_print": 0.27
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.3
+     },
+     {
+      "volume_mm3": 0.388,
+      "layers": 2,
+      "z_print": [
+       0.0,
+       0.4
+      ],
+      "where": {
+       "part": [
+        -11.97,
+        19.67,
+        0.2
+       ],
+       "z_print": 0.2
+      },
+      "centroid": {
+       "part": [
+        -11.97,
+        20.24,
+        0.27
+       ],
+       "z_print": 0.27
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.3
+     },
+     {
+      "volume_mm3": 0.386,
+      "layers": 2,
+      "z_print": [
+       0.0,
+       0.4
+      ],
+      "where": {
+       "part": [
+        -15.27,
+        17.87,
+        0.4
+       ],
+       "z_print": 0.4
+      },
+      "centroid": {
+       "part": [
+        -15.27,
+        19.75,
+        0.33
+       ],
+       "z_print": 0.33
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.3
+     },
+     {
+      "volume_mm3": 0.102,
+      "layers": 1,
+      "z_print": [
+       0.8,
+       1.0
+      ],
+      "where": {
+       "part": [
+        9.13,
+        -2.23,
+        1.0
+       ],
+       "z_print": 1.0
+      },
+      "centroid": {
+       "part": [
+        9.2,
+        -0.4,
+        1.0
+       ],
+       "z_print": 1.0
+      },
+      "t_min_mm": 0.2,
+      "t_median_mm": 0.2
+     }
+    ]
+   },
+   "z_gaps": {
+    "rule": "empty runs of <= 0.4 mm in Z between material, at least 1 mm across (a flat clearance: the ceiling fuses with the floor)",
+    "area_mm2": 0,
+    "regions": []
+   },
+   "deposit": {
+    "rule": "G-code model extrusions rasterised (width from LINE_WIDTH) vs design section; lost = design within 0.75 mm of a wall farther than 0.15 mm from any extrusion; excess = extrusion farther than 0.15 mm outside the design; layer 1 lost is reported apart (elephant-foot compensation)",
+    "layers_compared": 35,
+    "lost_mm3": 0.176,
+    "lost_layer1_mm3": 0.018,
+    "excess_mm3": 0.0,
+    "lost_wall_mm3": 0,
+    "lost_edge_mm3": 0.048,
+    "lost_note": "lost regions: 'wall' = mostly inside strip-shaped thin walls (exact thin-wall analysis) over >= 5 layers: a thin wall the slicer drops or under-fills; 'edge' = sub-line tips of knife edges, sharp corners and sloped surfaces",
+    "lost_regions": [
+     {
+      "kind": "edge",
+      "volume_mm3": 0.024,
+      "layers": 1,
+      "in_thin_wall_fraction": 0.0,
+      "z_print": [
+       0.8,
+       1.0
+      ],
+      "where": {
+       "part": [
+        -16.17,
+        19.87,
+        0.8
+       ],
+       "z_print": 0.8
+      },
+      "centroid": {
+       "part": [
+        -16.14,
+        19.95,
+        0.8
+       ],
+       "z_print": 0.8
+      }
+     },
+     {
+      "kind": "edge",
+      "volume_mm3": 0.024,
+      "layers": 1,
+      "in_thin_wall_fraction": 0.0,
+      "z_print": [
+       3.0,
+       3.2
+      ],
+      "where": {
+       "part": [
+        14.43,
+        14.97,
+        3.0
+       ],
+       "z_print": 3.0
+      },
+      "centroid": {
+       "part": [
+        14.48,
+        14.92,
+        3.0
+       ],
+       "z_print": 3.0
+      }
+     }
+    ],
+    "excess_regions": []
+   }
+  },
+  "sec": 2.3,
+  "sec_vector": 0.4
+ },
+ "summary": {
+  "time_h": 0.346,
+  "time_print_h": 0.227,
+  "mass_total_g": 4.14,
+  "mass_model_g": 4.11,
+  "support_g": 0,
+  "support_interface_g": 0,
+  "support_transition_g": 0,
+  "support_filament_2_g": 0.0,
+  "prime_tower_g": 0,
+  "flush_g": 0.0,
+  "part_plus_support_g": 4.11,
+  "layers": 35,
+  "tool_changes": 0,
+  "filament_cost": 0.131,
+  "height_mm": 7.0,
+  "fits": true,
+  "fits_as_placed": true,
+  "first_layer_mm2": 659.0,
+  "overhang_lt45_mm2": 4.1,
+  "overhang_lt30_mm2": 2.8,
+  "unsupported_lt45_mm2": 0.0,
+  "unsupported_lt30_mm2": 0.0,
+  "bed_edge_overhang_mm2": 0.0,
+  "support_on_model_mm2": 0.0,
+  "support_column_mm3": 0.0,
+  "bridges": 0,
+  "max_bridge_mm": 0,
+  "bridges_over_10mm": 0,
+  "islands": 0,
+  "island_mm2": 0,
+  "max_ledge_mm": 0,
+  "thin_wall_mm3": 0,
+  "thin_wall_lt1line_mm3": 0,
+  "thin_walls": 0,
+  "thin_taper_mm3": 0.5,
+  "thin_neck_lt1line_mm3": 0,
+  "gap_slots": 0,
+  "gap_slot_mm3": 0,
+  "gap_slot_fuse_mm3": 0,
+  "gap_pinches": 0,
+  "gap_pinch_fuse_mm3": 0,
+  "gap_mm3": 3.41,
+  "z_gap_mm2": 0,
+  "holes": 0,
+  "holes_will_close": 0,
+  "holes_small": 0,
+  "thin_z_mm3": 3.25,
+  "gcode_lost_mm3": 0.176,
+  "gcode_lost_wall_mm3": 0,
+  "gcode_excess_mm3": 0.0,
+  "flags": {
+   "critical": 0,
+   "major": 0,
+   "minor": 0,
+   "info": 0
+  }
+ },
+ "flags": [],
+ "sec": 4.9,
+ "figure": "slice_ring.png"
+}
